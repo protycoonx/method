@@ -1,0 +1,42 @@
+📤 Push a File to GitHub using Git Bash
+✅ 1. Open Git Bash in your project folder
+Go to your project folder
+Right-click → Git Bash Here
+✅ 2. Initialize Git (only first time)
+git init
+✅ 3. Add your GitHub repo link
+
+👉 Copy your repo URL from GitHub (green Code button)
+
+Then run:
+
+git remote add origin https://github.com/your-username/repo-name.git
+✅ 4. Add files to staging
+git add .
+
+👉 This adds all files
+
+(Or for single file 👇)
+
+git add filename.java
+✅ 5. Commit your file
+git commit -m "first commit"
+✅ 6. Push to GitHub
+git branch -M main
+git push -u origin main
+🔥 That’s it!
+
+Your file is now uploaded to GitHub 🎉
+
+⚠️ Common Errors (very important)
+❌ If it asks for login:
+Use your GitHub username
+For password → use Personal Access Token (not your password)
+❌ If “remote already exists”:
+git remote remove origin
+git remote add origin YOUR_URL
+💡 Simple Flow to Remember
+git init
+git add .
+git commit -m "message"
+git push
